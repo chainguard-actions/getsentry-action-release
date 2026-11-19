@@ -1,6 +1,16 @@
 {
   "owner": "getsentry",
   "repo": "action-release",
-  "version": "",
-  "url": "https://github.com/getsentry/action-release"
+  "version": "v3.9.0",
+  "commit_sha": "a1abafc2e9bae87dc3d436b2b8f5e68de73aa52c",
+  "url": "https://github.com/getsentry/action-release",
+  "policy_sha": "374911c4be584df24e6da57af2d990570ef0f859",
+  "test_policy_sha": "843adf9e4b8f85d0c08b27b9d0b09dd094b54702",
+  "test_agent_version": "2",
+  "harden_agent_version": "2",
+  "dist_artifact": {
+    "gcs_uri": "gs://patch-actions-node-artifacts/dist-artifacts/getsentry/action-release/v3.9.0/sha256-08655ed42200c65e99748d7ad506275de928f2ccf5fc63a59862f10ccf21bfe5.tar.gz",
+    "sha256": "08655ed42200c65e99748d7ad506275de928f2ccf5fc63a59862f10ccf21bfe5",
+    "size_bytes": 876024
+  }
 }
