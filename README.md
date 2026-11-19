@@ -17,6 +17,7 @@ Hardened by [Chainguard](https://www.chainguard.dev) from the upstream action at
 | v3.7.2 | [`v3.7.2`](https://github.com/chainguard-actions/getsentry-action-release/tree/v3.7.2) | [`e6703d0`](https://github.com/getsentry/action-release/commit/e6703d0b00208e0b3687ba660d18ab5af7892821) | [`HARDENING.md`](https://github.com/chainguard-actions/getsentry-action-release/blob/v3.7.2/HARDENING.md) |
 | v3.8.0 | [`v3.8.0`](https://github.com/chainguard-actions/getsentry-action-release/tree/v3.8.0) | [`d55c8c3`](https://github.com/getsentry/action-release/commit/d55c8c3b7375607e972b710f12926b676d89d7d2) | [`HARDENING.md`](https://github.com/chainguard-actions/getsentry-action-release/blob/v3.8.0/HARDENING.md) |
 | v3.9.0 | [`v3.9.0`](https://github.com/chainguard-actions/getsentry-action-release/tree/v3.9.0) | [`a1abafc`](https://github.com/getsentry/action-release/commit/a1abafc2e9bae87dc3d436b2b8f5e68de73aa52c) | [`HARDENING.md`](https://github.com/chainguard-actions/getsentry-action-release/blob/v3.9.0/HARDENING.md) |
+| v3.9.1 | [`v3.9.1`](https://github.com/chainguard-actions/getsentry-action-release/tree/v3.9.1) | [`2e505a7`](https://github.com/getsentry/action-release/commit/2e505a70ff06dac263413242aa3617fec90134e5) | [`HARDENING.md`](https://github.com/chainguard-actions/getsentry-action-release/blob/v3.9.1/HARDENING.md) |
 
 ## Privacy
 
